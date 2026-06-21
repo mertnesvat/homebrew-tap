@@ -8,7 +8,7 @@ cask "slashed" do
   desc "Menu-bar AI text transformer — type //instruction, press a hotkey, rewrite in place"
   homepage "https://github.com/mertnesvat/homebrew-tap"
 
-  depends_on macos: ">= :sonoma" # macOS 14+
+  depends_on macos: :sonoma # macOS 14+ (symbol form = "this version or newer")
   auto_updates false             # no Sparkle in v1; re-run `brew upgrade` to update
 
   app "Slashed.app"

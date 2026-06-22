@@ -1,6 +1,6 @@
 cask "slashed" do
-  version "1.0.0"
-  sha256 "84b8864fb245f3a502cbea1c64019da42e27bcd132d5c10ba5d4846223bd9709"
+  version "1.0.1"
+  sha256 "95189f2db87e0d0c34f454e0cbe5003514d3fcf26b4b6cfb51f994e7bdf94275"
 
   url "https://github.com/mertnesvat/homebrew-tap/releases/download/v#{version}/Slashed-#{version}.dmg",
       verified: "github.com/mertnesvat/homebrew-tap/"
